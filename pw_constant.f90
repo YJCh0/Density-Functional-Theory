@@ -1,0 +1,10 @@
+       MODULE pw_constant
+
+       IMPLICIT NONE
+       SAVE
+
+       REAL, PARAMETER :: eV2Har = 0.036749309
+       REAL, PARAMETER :: Ang2Bohr = 1.8897259886
+       REAL, PARAMETER :: pi = 3.141592653589793238462643383279
+
+       END MODULE pw_constant
